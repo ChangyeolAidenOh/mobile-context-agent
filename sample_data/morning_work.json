@@ -1,0 +1,32 @@
+{
+  "time": "08:42",
+  "location": "home",
+  "battery": 61,
+  "recent_apps": [
+    {
+      "app": "Calendar",
+      "action": "open",
+      "timestamp": "08:35"
+    },
+    {
+      "app": "Gmail",
+      "action": "open",
+      "timestamp": "08:37"
+    },
+    {
+      "app": "Slack",
+      "action": "open",
+      "timestamp": "08:40"
+    }
+  ],
+  "notifications": [
+    {
+      "app": "Slack",
+      "content": "Team sync moved to 9 AM"
+    },
+    {
+      "app": "Gmail",
+      "content": "Meeting agenda attached"
+    }
+  ]
+}

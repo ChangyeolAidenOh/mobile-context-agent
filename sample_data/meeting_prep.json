@@ -1,0 +1,32 @@
+{
+  "time": "09:52",
+  "location": "office",
+  "battery": 84,
+  "recent_apps": [
+    {
+      "app": "Calendar",
+      "action": "open",
+      "timestamp": "09:45"
+    },
+    {
+      "app": "Gmail",
+      "action": "open_attachment",
+      "timestamp": "09:47"
+    },
+    {
+      "app": "Notes",
+      "action": "open",
+      "timestamp": "09:50"
+    }
+  ],
+  "notifications": [
+    {
+      "app": "Calendar",
+      "content": "Design review starts in 10 minutes"
+    },
+    {
+      "app": "Gmail",
+      "content": "Updated meeting agenda attached"
+    }
+  ]
+}
